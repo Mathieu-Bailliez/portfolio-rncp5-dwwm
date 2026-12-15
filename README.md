@@ -8,7 +8,7 @@ Stage 1 – Formation, brainstorming et MVP : en cours
 | Étape | Document | Statut |
 |---|---|---|
 | Stage 1 – Formation et idéation | [Stage 1 Report](https://docs.google.com/document/d/1VbljNGrqK1RePYWnzGT0RHG8EzsXHBFeW0qyRwJ1ljU/edit?tab=t.0#heading=h.k4y0cgnqg0ld) | Terminé |
-| Stage 2 – Planification | à venir | – |
+| Stage 2 – Planification | [Stage 2 Report](https://docs.google.com/document/d/1F-q1lC0DwBW0uaoiOEHpiNhepVYdU2yiBIie7Tb4zJA/edit?tab=t.0#heading=h.p28a3ikvbtel) | – |
 
 ## Suivi
 [Tableau GitHub Project](https://github.com/users/Mathieu-Bailliez/projects/7)
